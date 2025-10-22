@@ -18,8 +18,8 @@ importers:
         specifier: 10.0.0
         version: 10.0.0
       hono:
-        specifier: 4.5.6
-        version: 4.5.6
+        specifier: 4.10.2
+        version: 4.10.2
       ts-node:
         specifier: 10.9.2
         version: 10.9.2(@types/node@22.4.1)(typescript@5.5.4)
@@ -292,9 +292,9 @@ packages:
     resolution: {integrity: sha512-pCcEwRi+TKpMlxAQObHDQ56KawURgyAf6jtIY046fJ5tIv3zDe/LEIubckAO8fj6JnAxLdmWkUfNyulQ2iKdEw==}
     engines: {node: '>=14.0.0'}
 
-  hono@4.5.6:
-    resolution: {integrity: sha512-9SuUC/zLQv8YAcnIxJko0KCeLI0Q6menPsDWuJ9jaH+r8ZkVXeLqeLs1QJXCPKKbURAWj9x0SJBSFh803EnAUw==}
-    engines: {node: '>=16.0.0'}
+  hono@4.10.2:
+    resolution: {integrity: sha512-p6fyzl+mQo6uhESLxbF5WlBOAJMDh36PljwlKtP5V1v09NxlqGru3ShK+4wKhSuhuYf8qxMmrivHOa/M7q0sMg==}
+    engines: {node: '>=16.9.0'}
 
   http-proxy-agent@5.0.0:
     resolution: {integrity: sha512-n2hY8YdoRE1i7r6M0w9DIw5GgZN0G25P8zLCRQ8rjXtTU3vsNFBI/vWK/UIeE6g5MUUz6avwAPXmL6Fy9D/90w==}
@@ -788,7 +788,7 @@ snapshots:
       - encoding
       - supports-color
 
-  hono@4.5.6: {}
+  hono@4.10.2: {}
 
   http-proxy-agent@5.0.0:
     dependencies:
